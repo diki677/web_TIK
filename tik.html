@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard SI Bid TIK Polda Sultra</title>
+    <link rel="stylesheet" href="tik.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="logo">
+                <h3>BID TIK POLDA SULTRA</h3>
+                <p>Sistem Informasi Terpadu</p>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li class="active"><a href="#"><i class="icon">🏠</i> Dashboard Utama</a></li>
+                    <li><a href="#"><i class="icon">📊</i> Data & Statistik (Pullahta)</a></li>
+                    <li><a href="#"><i class="icon">💻</i> Inventaris Aset TIK (Urinti)</a></li>
+                    <li><a href="#"><i class="icon">⚙️</i> Layanan Dukungan Teknis</a></li>
+                    <li><a href="#"><i class="icon">📜</i> Manajemen Dokumen</a></li>
+                    <li><a href="#"><i class="icon">👤</i> Profil Pengguna</a></li>
+                    <li><a href="#"><i class="icon">🚪</i> Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <h1>Selamat Datang, Kasubbid Tekinfo</h1>
+                <div class="user-info">
+                    <span>NRP: 70010010</span>
+                </div>
+            </header>
+
+            <section class="statistik-cards">
+                <div class="card card-blue">
+                    <h2>52</h2>
+                    <p>Total Perangkat TIK Aktif</p>
+                </div>
+                <div class="card card-red">
+                    <h2>3</h2>
+                    <p>Gangguan Jaringan Kritis (Urgent)</p>
+                </div>
+                <div class="card card-green">
+                    <h2>127</h2>
+                    <p>Dokumen SOP Terdokumentasi</p>
+                </div>
+                <div class="card card-yellow">
+                    <h2>18</h2>
+                    <p>Permintaan Dukungan (Bulan Ini)</p>
+                </div>
+            </section>
+
+            <section class="laporan-terbaru">
+                <h2>Laporan Dukungan Terbaru</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID Tiket</th>
+                            <th>Unit Pelapor</th>
+                            <th>Masalah</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>TK-0021</td>
+                            <td>Sat Reskrim</td>
+                            <td>Gagal Akses Jaringan Lokal</td>
+                            <td class="status-warning">⏳ Proses</td>
+                        </tr>
+                        <tr>
+                            <td>TK-0020</td>
+                            <td>Sat Lantas</td>
+                            <td>Perlu Instalasi Aplikasi Baru</td>
+                            <td class="status-success">✅ Selesai</td>
+                        </tr>
+                        <tr>
+                            <td>TK-0019</td>
+                            <td>SPKT</td>
+                            <td>Kerusakan Printer Layanan</td>
+                            <td class="status-danger">🔥 Baru</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
